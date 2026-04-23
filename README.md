@@ -37,6 +37,9 @@ A modern, visually stunning, and fully responsive personal portfolio website bui
 - 🔄 Parallax background effect
 - ⬆️ Scroll-to-top button
 
+## Added Documentation link 
+https://docs.google.com/document/d/1b0cKGcTYzTrgKjsBA3Fz6kzryhe3V8A1cb_VVvODYKM/edit?usp=sharing
+
 ## 📁 File Structure
 
 ```
