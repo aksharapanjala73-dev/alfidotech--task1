@@ -1,6 +1,9 @@
 # 🎨 Akshara Panjala - Personal Portfolio Website
 
 A modern, visually stunning, and fully responsive personal portfolio website built with **HTML, CSS, and JavaScript**. Designed to impress recruiters and showcase professional skills with premium UI/UX.
+## deployed live link :
+https://alfidotech-task1.vercel.app/
+
 
 ## ✨ Features
 
@@ -39,6 +42,7 @@ A modern, visually stunning, and fully responsive personal portfolio website bui
 
 ## Added Documentation link 
 https://docs.google.com/document/d/1b0cKGcTYzTrgKjsBA3Fz6kzryhe3V8A1cb_VVvODYKM/edit?usp=sharing
+
 
 ## 📁 File Structure
 
